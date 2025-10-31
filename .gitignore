@@ -1,0 +1,32 @@
+# 가상환경
+metavenv/
+venv/
+env/
+ENV/
+
+# .env 파일 (API 키 등 민감한 정보)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 생성된 이미지
+*.png
+*.jpg
+*.jpeg
+generated_image.*
+
+# 기타
+.DS_Store
+*.log
+

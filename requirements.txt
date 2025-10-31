@@ -1,0 +1,9 @@
+# 테트리스 게임용 패키지
+pygame>=2.5.0
+
+# 이미지 프롬프트 생성기용 패키지
+google-generativeai>=0.3.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+google-genai>=0.2.0
+
