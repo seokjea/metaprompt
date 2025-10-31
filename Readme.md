@@ -1,29 +1,20 @@
-## 파이썬 테트리스 실행 방법
+# 이미지 프롬프트 자동 생성 파이프라인
 
-### 요구 사항
-- Python 3.9+
+이 프로젝트는 Google Gemini AI를 사용하여, 사용자의 간단한 아이디어를 이미지 생성 모델(Imagen, Nano Banana 등)을 위한 상세하고 풍부한 프롬프트로 자동 변환하는 도구입니다.
 
-### 설치 및 실행 (Windows / macOS / Linux)
+나아가, 생성된 상세 프롬프트를 사용해 실제 이미지까지 생성하는 '자동화 파이프라인' 기능을 포함합니다.
+
+## 아이디어 개요
+
+이 코드의 핵심은 API를 두 번 호출하는 **체인(Chain)** 구조입니다:
+
+1.  **1차 호출 (Gemini)**: 사용자의 간단한 아이디어(예: "도서관 고양이")를 입력받아, 이미지 생성 모델이 알아들을 수 있는 상세하고 풍부한 프롬프트를 생성합니다.
+2.  **2차 호출 (Imagen API 등)**: 1차에서 생성된 상세 프롬프트를 입력으로 넣어 고품질 이미지를 생성합니다.
+
+## 설치 방법
+
+### 1. 프로젝트 복제 (Clone)
+
 ```bash
-python -m venv .venv
-. .venv/Scripts/activate  # Windows PowerShell: .\.venv\Scripts\Activate.ps1
-pip install -U pip
-pip install -r requirements.txt
-python tetris.py
-```
-
-### 조작키
-- 좌/우 화살표: 좌/우 이동
-- 아래 화살표: 소프트 드롭
-- Space: 하드 드롭
-- Z: 반시계 회전
-- X / 위 화살표: 시계 회전
-- P: 일시정지/재개
-- R: 재시작
-- Esc: 종료
-
-### 특징
-- 10x20 보드, 7개 테트로미노, 다음 큐, 고스트 피스, 홀드, 스코어/레벨, 라인 클리어
-
-
-
+git clone [Your-Repository-URL]
+cd [Your-Project-Directory]
